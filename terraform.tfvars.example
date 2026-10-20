@@ -1,0 +1,5 @@
+project_name       = "myapp"
+environment        = "production"
+aws_region         = "us-east-1"
+app_instance_count = 2
+db_password        = "REPLACE_WITH_A_STRONG_PASSWORD"
