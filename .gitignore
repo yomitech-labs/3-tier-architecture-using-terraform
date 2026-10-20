@@ -1,0 +1,6 @@
+# Terraform variables and state
+*.tfvars
+*.tfvars.json
+*.tfstate
+*.tfstate.*
+.terraform/
