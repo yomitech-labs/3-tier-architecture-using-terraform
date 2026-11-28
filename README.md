@@ -1,3 +1,6 @@
+# Built by Abiodun Michael Oludele - Cloud & DevOps Engineer, Lagos, Nigeria· 
+[LinkedIn](https://www.linkedin.com/in/abiodun-oludele-51728a252) · [GitHub](https://github.com/Yomi-Tech-Life)
+
 # Three-Tier AWS Application Infrastructure
 
 This repository contains Terraform configuration for a small three-tier web
